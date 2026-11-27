@@ -1,21 +1,21 @@
 {
   "version": "1.0.0",
   "electron": "33.4.11",
-  "date": "2026-11-27T17:33:01.434Z",
+  "date": "2026-11-27T18:02:22.682Z",
   "notes": "Bản phát hành đầu tiên của Karen: tab, lịch sử, dấu trang, tiện ích, cookies, Karen Shield, cửa hàng tiện ích độc quyền, Karen VPN và tự động cập nhật.",
   "app": {
     "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.0/karen-app-1.0.0.zip",
-    "sha256": "dd26668e4f94492583e9901b2137a41d22d252c3fa6b7f6277c41701dd670377",
-    "size": 108791
+    "sha256": "04708eddf87eae6d0b7172243e4c79c72db9e2a6e4de4e89a9636616d336be7a",
+    "size": 109031
   },
   "full": {
     "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.0/karen-full-1.0.0.zip",
-    "sha256": "7816b9fa03fcc97611bff2d2f0bbbb9697691f8fe9a7ddf9f90818fb8aab312c",
-    "size": 117837992
+    "sha256": "8313ea4e9e9e867fe1afbccb4af9038b4443b3a2f93f9a52e3c3b81b48d133cd",
+    "size": 117838230
   },
   "installer": {
     "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.0/Karen-Setup-1.0.0.exe",
-    "sha256": "f216a4459824d5e621f570fc80c61a4e601464509db48e6ee0055d3e5017f4fe",
-    "size": 81790603
+    "sha256": "09d0a41ece4259894391eec05781520c05ce69086c9d324236de32be18468292",
+    "size": 81790727
   }
 }
