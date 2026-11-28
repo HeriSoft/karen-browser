@@ -1,21 +1,21 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "electron": "33.4.11",
-  "date": "2026-11-28T07:34:48.012Z",
-  "notes": "Karen 1.0.8 — Karen Shield chặn quảng cáo YouTube: bỏ dữ liệu quảng cáo khỏi trình phát trước khi phát (quảng cáo đầu/giữa video không còn được lên lịch), ẩn ô quảng cáo trong trang, tự bỏ qua nếu quảng cáo vẫn lọt, chặn các đường dẫn quảng cáo của YouTube. Tắt Shield để YouTube hoạt động như cũ.",
+  "date": "2026-11-28T08:34:30.588Z",
+  "notes": "Sửa lỗi Karen Downloader báo net::ERR_BLOCKED_BY_CLIENT; tải video qua Karen VPN (proxy có mật khẩu HTTP/SOCKS5, yt-dlp cũng đi qua VPN); link video chuyển hướng không còn bị Karen Shield chặn.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.8/karen-app-1.0.8.zip",
-    "sha256": "0d77a9ff04f1a7605e3a48bd0f17f4069d04168c5c4b5210af5f4305eedcccfb",
-    "size": 252970
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.9/karen-app-1.0.9.zip",
+    "sha256": "2bf2c17cd846396feaed26c87f2f57910c66c03fa29aab312594db8d781e9d85",
+    "size": 256401
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.8/karen-full-1.0.8.zip",
-    "sha256": "da0389bba97e6fba6dcc1d51ce0678ba54f4948810339efd332e7c2750b0945e",
-    "size": 117996096
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.9/karen-full-1.0.9.zip",
+    "sha256": "72c11e5caa8f293ba5d68c7fd9a2dc2ce3478f78bfafde5381edbff1a7d84f58",
+    "size": 117999528
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.8/Karen-Setup-1.0.8.exe",
-    "sha256": "a0b67d6327c889d50364b8be242d0fbf017ab0fbddc81aef2550270f879b42d5",
-    "size": 81895099
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.9/Karen-Setup-1.0.9.exe",
+    "sha256": "32fd23b64b025d25d78110fc28b90095f750787f00dd8a87681492aa4b43d16e",
+    "size": 81897172
   }
 }
