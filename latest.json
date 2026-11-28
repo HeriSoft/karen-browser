@@ -1,21 +1,21 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "electron": "33.4.11",
-  "date": "2026-11-28T06:14:53.221Z",
-  "notes": "Karen 1.0.6 — Sửa lỗi Karen Downloader báo \"Requested format is not available\" với YouTube khi đang đăng nhập (không gửi cookie YouTube trừ khi video yêu cầu đăng nhập; tự thử lại với/không cookie; thêm phương án định dạng dự phòng). Mới: nút \"Xuất cookies.txt\" trong karen://cookies — chọn trang cần xuất, định dạng Netscape cho yt-dlp, gallery-dl, curl…",
+  "date": "2026-11-28T07:11:02.936Z",
+  "notes": "Karen 1.0.7 — Karen Downloader tải YouTube Full HD/2K/4K: thêm Deno (bộ chạy JavaScript yt-dlp cần cho YouTube, ~43 MB, tải một lần từ GitHub chính thức, kiểm tra SHA-256). Bảng tải tự chọn sẵn chất lượng đang phát; cùng độ phân giải ưu tiên H.264 + AAC để mở được trên mọi trình phát; nhận đúng chất lượng của video dọc (Shorts, Reels, TikTok).",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.6/karen-app-1.0.6.zip",
-    "sha256": "26c627ea23cb1835960173d4a8646943502db785a19cbc1d3d23e737649ea521",
-    "size": 248052
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.7/karen-app-1.0.7.zip",
+    "sha256": "fb6528e5b4737be0182e65fba078975797f90132530e8d518c68d672e10826d1",
+    "size": 250574
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.6/karen-full-1.0.6.zip",
-    "sha256": "a57ba6ac87d72b66e63b407b5a35ac272f8f16b2dac3b9e6581bd5e00c98e8be",
-    "size": 117991181
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.7/karen-full-1.0.7.zip",
+    "sha256": "ea38d7dc287fb7925bae50014fb4c09266341c7dd50dd284c16351ebeeef2350",
+    "size": 117993702
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.6/Karen-Setup-1.0.6.exe",
-    "sha256": "fcd66762da6e57f9ca164bd73eec3aeb032d46d2ca4a098baceb2601992cc7a2",
-    "size": 81891545
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.7/Karen-Setup-1.0.7.exe",
+    "sha256": "61264c605e50c4eec96600ce9586fe9cd6cc30e43653fad806786a33dd37ef33",
+    "size": 81893145
   }
 }
