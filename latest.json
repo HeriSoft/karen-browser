@@ -1,21 +1,21 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "electron": "33.4.11",
-  "date": "2026-11-28T03:06:53.345Z",
-  "notes": "Karen 1.0.3: giao diện đa ngôn ngữ — Karen và Karen VPN tự đổi theo quốc gia hoặc ngôn ngữ bạn chọn (Tiếng Việt, English, 日本語, 한국어, 中文简体, 中文繁體, ไทย, Bahasa Indonesia). Multilingual UI.",
+  "date": "2026-11-28T05:48:58.461Z",
+  "notes": "Karen 1.0.4 — Karen Downloader mới: bảng tải video riêng (ảnh, tiêu đề, chọn chất lượng 360p–4K hoặc MP3), biểu tượng riêng; tải được video từ YouTube, X, Instagram, TikTok, Facebook, Threads, Vimeo… (yt-dlp + ffmpeg tải từ GitHub chính thức khi dùng lần đầu, kiểm tra SHA-256); tải HLS từ trình phát hls.js/blob:, CDN khác tên miền, gửi Referer và cookie đúng site. Không hỗ trợ video có DRM.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.3/karen-app-1.0.3.zip",
-    "sha256": "fb1146123d3d1a5fe5adcffa100923575a67b522e56de7775202f2e1d28ee979",
-    "size": 200904
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.4/karen-app-1.0.4.zip",
+    "sha256": "b69989c9f68cf9da979bb7da36ee9a4d25c2bb08c2a21cb8542bfe596a43e711",
+    "size": 228016
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.3/karen-full-1.0.3.zip",
-    "sha256": "999833079e0f10e8ca186e613b1a199eb6fb99590764965ce72b5542437b8116",
-    "size": 117930109
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.4/karen-full-1.0.4.zip",
+    "sha256": "731654a7f1a4f7b54eb1afaa9a925484964d1c9b82d2f255a7f030aaf0c882de",
+    "size": 117971145
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.3/Karen-Setup-1.0.3.exe",
-    "sha256": "997ffd61fde38ec92c90118674ad4facaa010eab9182878b9fc15b0ae2ad45cd",
-    "size": 81844083
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.4/Karen-Setup-1.0.4.exe",
+    "sha256": "1a4e0c5755687d3963862395823a3656aea6a0206469ca05bbc383de79db0484",
+    "size": 81875294
   }
 }
