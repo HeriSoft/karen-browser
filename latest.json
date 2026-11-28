@@ -1,21 +1,21 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "electron": "45.5.0",
-  "date": "2026-11-28T14:14:20.902Z",
-  "notes": "Tiện ích Chrome: bổ sung omnibox, tts, search, fontSettings, contentSettings, browsingData, privacy — sửa Mouse Tooltip Translator và các tiện ích bị dừng lúc khởi động.",
+  "date": "2026-11-28T15:03:42.015Z",
+  "notes": "Sửa lỗi xác minh bảo mật Cloudflare lặp mãi (trang 'Thực hiện xác minh bảo mật'): Karen dùng User-Agent thật thay vì giả Chrome (riêng đăng nhập Google vẫn dùng UA Chrome); ngôn ngữ trang web đặt bằng --lang của Chromium thay vì ghi đè JavaScript.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.15/karen-app-1.0.15.zip",
-    "sha256": "137db853c96b1a55796564b9bd0a5b1cba89269d086d3945cde95623ff76d13b",
-    "size": 277410
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.16/karen-app-1.0.16.zip",
+    "sha256": "3e1f9939e3e4eec21784a037eac2aca93dbae6d19507054c507c009a1219c90e",
+    "size": 278085
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.15/karen-full-1.0.15.zip",
-    "sha256": "83be67f6134007b87dd5bb5b6c779ffe39dafa00184f2b2f15399ca294fea3d8",
-    "size": 162110389
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.16/karen-full-1.0.16.zip",
+    "sha256": "10360d84109f67de7a07da8cd6dd739901411de433cb2d36ba5241a2a9916b06",
+    "size": 162111064
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.15/Karen-Setup-1.0.15.exe",
-    "sha256": "e47c7f0dd2ff1ac6adf9f2bd4070f49dab30c876ff95520c79cc333f0bf1b0ae",
-    "size": 115675151
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.16/Karen-Setup-1.0.16.exe",
+    "sha256": "65fc2ac09268072311d232335ca79d32d9b5f4c79e9bd7c5a7522beb6d246a5d",
+    "size": 115675619
   }
 }
