@@ -1,21 +1,21 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "electron": "33.4.11",
-  "date": "2026-11-28T09:47:27.156Z",
-  "notes": "Tải video Douyin (không cần đăng nhập, tối đa 1080p, bài nhiều ảnh); TikTok tải qua yt-dlp ổn định hơn; báo khi video Instagram/Facebook tải về không có tiếng (cần đăng nhập trong Karen).",
+  "date": "2026-11-28T10:52:20.709Z",
+  "notes": "Tải ảnh / album Instagram (gallery-dl, cần đăng nhập Instagram trong Karen): nút Tải ảnh / album trong Karen Downloader trên bài viết Instagram.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.11/karen-app-1.0.11.zip",
-    "sha256": "049dbca6c844c754400f67508515bfc38c809c3e34ad8acba97c50bb87fb36be",
-    "size": 263029
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.12/karen-app-1.0.12.zip",
+    "sha256": "468f8d6098fcdad8e9cc532ef1e12b4017c4620bb2eae374a3b538eaf0703c38",
+    "size": 266375
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.11/karen-full-1.0.11.zip",
-    "sha256": "a95bb9537247e2cff478b562fc6f18eee1b5dd17cb3c7552865e66ea987e034d",
-    "size": 118006171
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.12/karen-full-1.0.12.zip",
+    "sha256": "13833fe86d989cc3d5c6e4d2638714ba2baf8bf78a41ef1116b4f683c9abfb71",
+    "size": 118009516
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.11/Karen-Setup-1.0.11.exe",
-    "sha256": "8fb732cffc336f899bbf7534c7c3f3700d23cdfe42903118e5d51540d3a87829",
-    "size": 81901625
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.12/Karen-Setup-1.0.12.exe",
+    "sha256": "82ec39403e30afd0a70efa696bfa632881cae51a4aea6bcecb8f240cc1f64003",
+    "size": 81903672
   }
 }
