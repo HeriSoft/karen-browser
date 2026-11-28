@@ -1,21 +1,21 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "electron": "33.4.11",
-  "date": "2026-11-28T02:18:49.380Z",
-  "notes": "Karen 1.0.2: Karen Premium dành cho người dùng Pro — dùng chung key Pro cho mọi sản phẩm của Karen (kích hoạt ở Cài đặt → Karen Pro hoặc trong Karen VPN).",
+  "date": "2026-11-28T03:06:53.345Z",
+  "notes": "Karen 1.0.3: giao diện đa ngôn ngữ — Karen và Karen VPN tự đổi theo quốc gia hoặc ngôn ngữ bạn chọn (Tiếng Việt, English, 日本語, 한국어, 中文简体, 中文繁體, ไทย, Bahasa Indonesia). Multilingual UI.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.2/karen-app-1.0.2.zip",
-    "sha256": "ea8b3b9bf9a135a27dde42d44640517ac0bab7d83b029423c53791368db15f65",
-    "size": 115645
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.3/karen-app-1.0.3.zip",
+    "sha256": "fb1146123d3d1a5fe5adcffa100923575a67b522e56de7775202f2e1d28ee979",
+    "size": 200904
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.2/karen-full-1.0.2.zip",
-    "sha256": "ea500113afc2400a0a6308ca039ad166925df81ebacac4a7933fa9ed0600ec5b",
-    "size": 117844851
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.3/karen-full-1.0.3.zip",
+    "sha256": "999833079e0f10e8ca186e613b1a199eb6fb99590764965ce72b5542437b8116",
+    "size": 117930109
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.2/Karen-Setup-1.0.2.exe",
-    "sha256": "4ca0d1b25c304ba3d80da74c0fd60667d48426a73c68e5d7792779c245f96152",
-    "size": 81796119
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.3/Karen-Setup-1.0.3.exe",
+    "sha256": "997ffd61fde38ec92c90118674ad4facaa010eab9182878b9fc15b0ae2ad45cd",
+    "size": 81844083
   }
 }
