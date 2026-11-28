@@ -1,21 +1,21 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "electron": "33.4.11",
-  "date": "2026-11-27T18:22:20.413Z",
-  "notes": "Karen 1.0.1: hỗ trợ proxy SOCKS5 có tài khoản/mật khẩu (Karen tự đăng nhập qua cầu nối nội bộ). Sửa lỗi nhỏ.",
+  "date": "2026-11-28T02:18:49.380Z",
+  "notes": "Karen 1.0.2: Karen Premium dành cho người dùng Pro — dùng chung key Pro cho mọi sản phẩm của Karen (kích hoạt ở Cài đặt → Karen Pro hoặc trong Karen VPN).",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.1/karen-app-1.0.1.zip",
-    "sha256": "104dd3dc5b61fc60eb08d3f7708c716cb52d51e16db8b4e76dec9f352c90d532",
-    "size": 111017
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.2/karen-app-1.0.2.zip",
+    "sha256": "ea8b3b9bf9a135a27dde42d44640517ac0bab7d83b029423c53791368db15f65",
+    "size": 115645
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.1/karen-full-1.0.1.zip",
-    "sha256": "d06f80cf38b98b0fc2805eeabfc89d8f6d2ec457b79d11ec5e70ea5552cee2f6",
-    "size": 117840217
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.2/karen-full-1.0.2.zip",
+    "sha256": "ea500113afc2400a0a6308ca039ad166925df81ebacac4a7933fa9ed0600ec5b",
+    "size": 117844851
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.1/Karen-Setup-1.0.1.exe",
-    "sha256": "f503c55db27c7a5433e6bb12f84dc5dd025709bcee69e24867cbbe671e9d5559",
-    "size": 81792387
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.2/Karen-Setup-1.0.2.exe",
+    "sha256": "4ca0d1b25c304ba3d80da74c0fd60667d48426a73c68e5d7792779c245f96152",
+    "size": 81796119
   }
 }
