@@ -1,21 +1,21 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "electron": "33.4.11",
-  "date": "2026-11-28T09:18:24.393Z",
-  "notes": "Sửa lỗi tải video báo net::ERR_BLOCKED_BY_CLIENT trên trang https có video http (Karen gửi Referer như trình duyệt thông thường); thông báo lỗi rõ ràng hơn.",
+  "date": "2026-11-28T09:47:27.156Z",
+  "notes": "Tải video Douyin (không cần đăng nhập, tối đa 1080p, bài nhiều ảnh); TikTok tải qua yt-dlp ổn định hơn; báo khi video Instagram/Facebook tải về không có tiếng (cần đăng nhập trong Karen).",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.10/karen-app-1.0.10.zip",
-    "sha256": "79452bd6fdd8463020c6470673d63ec5fd87f7c48330ad3a6001f1d6785d2f12",
-    "size": 256566
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.11/karen-app-1.0.11.zip",
+    "sha256": "049dbca6c844c754400f67508515bfc38c809c3e34ad8acba97c50bb87fb36be",
+    "size": 263029
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.10/karen-full-1.0.10.zip",
-    "sha256": "0106214a76939da55b4fe3b6b659c13ec262caff14cd28acbf1b094f6a6ae94a",
-    "size": 117999707
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.11/karen-full-1.0.11.zip",
+    "sha256": "a95bb9537247e2cff478b562fc6f18eee1b5dd17cb3c7552865e66ea987e034d",
+    "size": 118006171
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.10/Karen-Setup-1.0.10.exe",
-    "sha256": "ff385ad500c5deb2bb34114e8f54082c0bc49b1ad839da02c811a466b7f08f44",
-    "size": 81897408
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.11/Karen-Setup-1.0.11.exe",
+    "sha256": "8fb732cffc336f899bbf7534c7c3f3700d23cdfe42903118e5d51540d3a87829",
+    "size": 81901625
   }
 }
