@@ -1,21 +1,21 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "electron": "33.4.11",
-  "date": "2026-11-28T07:11:02.936Z",
-  "notes": "Karen 1.0.7 — Karen Downloader tải YouTube Full HD/2K/4K: thêm Deno (bộ chạy JavaScript yt-dlp cần cho YouTube, ~43 MB, tải một lần từ GitHub chính thức, kiểm tra SHA-256). Bảng tải tự chọn sẵn chất lượng đang phát; cùng độ phân giải ưu tiên H.264 + AAC để mở được trên mọi trình phát; nhận đúng chất lượng của video dọc (Shorts, Reels, TikTok).",
+  "date": "2026-11-28T07:34:48.012Z",
+  "notes": "Karen 1.0.8 — Karen Shield chặn quảng cáo YouTube: bỏ dữ liệu quảng cáo khỏi trình phát trước khi phát (quảng cáo đầu/giữa video không còn được lên lịch), ẩn ô quảng cáo trong trang, tự bỏ qua nếu quảng cáo vẫn lọt, chặn các đường dẫn quảng cáo của YouTube. Tắt Shield để YouTube hoạt động như cũ.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.7/karen-app-1.0.7.zip",
-    "sha256": "fb6528e5b4737be0182e65fba078975797f90132530e8d518c68d672e10826d1",
-    "size": 250574
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.8/karen-app-1.0.8.zip",
+    "sha256": "0d77a9ff04f1a7605e3a48bd0f17f4069d04168c5c4b5210af5f4305eedcccfb",
+    "size": 252970
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.7/karen-full-1.0.7.zip",
-    "sha256": "ea38d7dc287fb7925bae50014fb4c09266341c7dd50dd284c16351ebeeef2350",
-    "size": 117993702
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.8/karen-full-1.0.8.zip",
+    "sha256": "da0389bba97e6fba6dcc1d51ce0678ba54f4948810339efd332e7c2750b0945e",
+    "size": 117996096
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.7/Karen-Setup-1.0.7.exe",
-    "sha256": "61264c605e50c4eec96600ce9586fe9cd6cc30e43653fad806786a33dd37ef33",
-    "size": 81893145
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.8/Karen-Setup-1.0.8.exe",
+    "sha256": "a0b67d6327c889d50364b8be242d0fbf017ab0fbddc81aef2550270f879b42d5",
+    "size": 81895099
   }
 }
