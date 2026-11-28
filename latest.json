@@ -1,21 +1,21 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "electron": "33.4.11",
-  "date": "2026-11-28T05:48:58.461Z",
-  "notes": "Karen 1.0.4 — Karen Downloader mới: bảng tải video riêng (ảnh, tiêu đề, chọn chất lượng 360p–4K hoặc MP3), biểu tượng riêng; tải được video từ YouTube, X, Instagram, TikTok, Facebook, Threads, Vimeo… (yt-dlp + ffmpeg tải từ GitHub chính thức khi dùng lần đầu, kiểm tra SHA-256); tải HLS từ trình phát hls.js/blob:, CDN khác tên miền, gửi Referer và cookie đúng site. Không hỗ trợ video có DRM.",
+  "date": "2026-11-28T05:54:21.727Z",
+  "notes": "Karen 1.0.5 — Sửa cập nhật tự động: Karen Downloader (biểu tượng riêng, manifest mới) giờ đi kèm gói cập nhật nhỏ, nên máy cập nhật từ 1.0.3/1.0.4 cũng có đầy đủ. Gồm toàn bộ tính năng của 1.0.4: bảng tải video, chọn chất lượng 360p–4K/MP3, tải từ YouTube, X, Instagram, TikTok, Facebook…",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.4/karen-app-1.0.4.zip",
-    "sha256": "b69989c9f68cf9da979bb7da36ee9a4d25c2bb08c2a21cb8542bfe596a43e711",
-    "size": 228016
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.5/karen-app-1.0.5.zip",
+    "sha256": "423290d05e5c01cd5cfa522dbcb5131d2e7fe05321d3ce64d245935289727c18",
+    "size": 242442
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.4/karen-full-1.0.4.zip",
-    "sha256": "731654a7f1a4f7b54eb1afaa9a925484964d1c9b82d2f255a7f030aaf0c882de",
-    "size": 117971145
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.5/karen-full-1.0.5.zip",
+    "sha256": "112fb88fc18e332381b6943e21f79250be28feef78b1ae6fad2feb7338750473",
+    "size": 117985572
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.4/Karen-Setup-1.0.4.exe",
-    "sha256": "1a4e0c5755687d3963862395823a3656aea6a0206469ca05bbc383de79db0484",
-    "size": 81875294
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.5/Karen-Setup-1.0.5.exe",
+    "sha256": "c31d39df327cdb09c8d105ebed48bdb1bf39a1a9b7bbf054a4cf51fab635a26e",
+    "size": 81888324
   }
 }
