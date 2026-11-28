@@ -1,21 +1,21 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "electron": "45.5.0",
-  "date": "2026-11-28T13:10:53.119Z",
-  "notes": "Khôi phục tab: Karen giữ phiên trước và hiện nút Khôi phục khi mở lại (cả khi bị tắt đột ngột); bản cài mới mặc định tiếp tục phiên trước. Tiện ích Chrome chạy ổn định hơn: bổ sung các API Electron thiếu (tabs.create, windows, notifications, downloads, cookies, contextMenus, commands, webNavigation…).",
+  "date": "2026-11-28T14:14:20.902Z",
+  "notes": "Tiện ích Chrome: bổ sung omnibox, tts, search, fontSettings, contentSettings, browsingData, privacy — sửa Mouse Tooltip Translator và các tiện ích bị dừng lúc khởi động.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.14/karen-app-1.0.14.zip",
-    "sha256": "649b14e9644db1710239b1f07e0ad5b8cc006f05f5752a5af41ac37fbc58999f",
-    "size": 276810
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.15/karen-app-1.0.15.zip",
+    "sha256": "137db853c96b1a55796564b9bd0a5b1cba89269d086d3945cde95623ff76d13b",
+    "size": 277410
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.14/karen-full-1.0.14.zip",
-    "sha256": "1ba743ca46a965472897a7ccfbba1c458d1e0e52c0d6ab7deb0a390b9946a737",
-    "size": 162109792
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.15/karen-full-1.0.15.zip",
+    "sha256": "83be67f6134007b87dd5bb5b6c779ffe39dafa00184f2b2f15399ca294fea3d8",
+    "size": 162110389
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.14/Karen-Setup-1.0.14.exe",
-    "sha256": "5bd263dda22a54d867e9fcc003d4b17daf346f86631389a51c0a6a2ca72238e6",
-    "size": 115674681
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.15/Karen-Setup-1.0.15.exe",
+    "sha256": "e47c7f0dd2ff1ac6adf9f2bd4070f49dab30c876ff95520c79cc333f0bf1b0ae",
+    "size": 115675151
   }
 }
