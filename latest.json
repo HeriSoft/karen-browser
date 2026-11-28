@@ -1,21 +1,21 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "electron": "33.4.11",
-  "date": "2026-11-28T08:34:30.588Z",
-  "notes": "Sửa lỗi Karen Downloader báo net::ERR_BLOCKED_BY_CLIENT; tải video qua Karen VPN (proxy có mật khẩu HTTP/SOCKS5, yt-dlp cũng đi qua VPN); link video chuyển hướng không còn bị Karen Shield chặn.",
+  "date": "2026-11-28T09:18:24.393Z",
+  "notes": "Sửa lỗi tải video báo net::ERR_BLOCKED_BY_CLIENT trên trang https có video http (Karen gửi Referer như trình duyệt thông thường); thông báo lỗi rõ ràng hơn.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.9/karen-app-1.0.9.zip",
-    "sha256": "2bf2c17cd846396feaed26c87f2f57910c66c03fa29aab312594db8d781e9d85",
-    "size": 256401
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.10/karen-app-1.0.10.zip",
+    "sha256": "79452bd6fdd8463020c6470673d63ec5fd87f7c48330ad3a6001f1d6785d2f12",
+    "size": 256566
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.9/karen-full-1.0.9.zip",
-    "sha256": "72c11e5caa8f293ba5d68c7fd9a2dc2ce3478f78bfafde5381edbff1a7d84f58",
-    "size": 117999528
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.10/karen-full-1.0.10.zip",
+    "sha256": "0106214a76939da55b4fe3b6b659c13ec262caff14cd28acbf1b094f6a6ae94a",
+    "size": 117999707
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.9/Karen-Setup-1.0.9.exe",
-    "sha256": "32fd23b64b025d25d78110fc28b90095f750787f00dd8a87681492aa4b43d16e",
-    "size": 81897172
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.10/Karen-Setup-1.0.10.exe",
+    "sha256": "ff385ad500c5deb2bb34114e8f54082c0bc49b1ad839da02c811a466b7f08f44",
+    "size": 81897408
   }
 }
