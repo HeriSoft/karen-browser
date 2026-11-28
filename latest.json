@@ -1,21 +1,21 @@
 {
-  "version": "1.0.13",
+  "version": "1.0.14",
   "electron": "45.5.0",
-  "date": "2026-11-28T12:01:32.615Z",
-  "notes": "Nâng cấp lõi lên Electron 45 / Chromium 156: cài được thêm tiện ích Chrome mới (Bitwarden, MetaMask…), vá bảo mật mới nhất. Instagram: nút Tải ảnh ngay trên ảnh và Tải ảnh / album trên bảng tin, trang cá nhân. Lần cập nhật này tải gói đầy đủ (lớn hơn bình thường).",
+  "date": "2026-11-28T13:10:53.119Z",
+  "notes": "Khôi phục tab: Karen giữ phiên trước và hiện nút Khôi phục khi mở lại (cả khi bị tắt đột ngột); bản cài mới mặc định tiếp tục phiên trước. Tiện ích Chrome chạy ổn định hơn: bổ sung các API Electron thiếu (tabs.create, windows, notifications, downloads, cookies, contextMenus, commands, webNavigation…).",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.13/karen-app-1.0.13.zip",
-    "sha256": "397997072d5d4fb714cf5df9f1169d0c44d4a1dffb774759623cc94b88ab3292",
-    "size": 270382
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.14/karen-app-1.0.14.zip",
+    "sha256": "649b14e9644db1710239b1f07e0ad5b8cc006f05f5752a5af41ac37fbc58999f",
+    "size": 276810
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.13/karen-full-1.0.13.zip",
-    "sha256": "0b5fc0cd6f5b7b8ada5bee5fda80e2afc6f315a130816d8359b588b7d84e1dfb",
-    "size": 162103362
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.14/karen-full-1.0.14.zip",
+    "sha256": "1ba743ca46a965472897a7ccfbba1c458d1e0e52c0d6ab7deb0a390b9946a737",
+    "size": 162109792
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.13/Karen-Setup-1.0.13.exe",
-    "sha256": "051a0621052f433fc9aa2390516400b714b3fc38147718e16490076b0b397676",
-    "size": 115669512
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.14/Karen-Setup-1.0.14.exe",
+    "sha256": "5bd263dda22a54d867e9fcc003d4b17daf346f86631389a51c0a6a2ca72238e6",
+    "size": 115674681
   }
 }
