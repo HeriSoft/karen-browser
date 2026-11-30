@@ -1,21 +1,21 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "electron": "45.5.0",
-  "date": "2026-11-28T15:03:42.015Z",
-  "notes": "Sửa lỗi xác minh bảo mật Cloudflare lặp mãi (trang 'Thực hiện xác minh bảo mật'): Karen dùng User-Agent thật thay vì giả Chrome (riêng đăng nhập Google vẫn dùng UA Chrome); ngôn ngữ trang web đặt bằng --lang của Chromium thay vì ghi đè JavaScript.",
+  "date": "2026-11-30T15:05:52.636Z",
+  "notes": "Karen 1.0.17 — Nhẹ hơn khi mở nhiều tab: mở lại phiên chỉ tải tab đang xem, tab lâu không dùng tự ngủ để nhả bộ nhớ và mở lại đúng chỗ (tắt được trong Cài đặt), ghi dữ liệu không còn làm khựng trình duyệt. Tải xuống: bảng tải tự mở khi bắt đầu và khi xong, icon không còn treo, bấm tải trong Karen Downloader sẽ hỏi thư mục và tên tệp. Chuột phải vào thanh địa chỉ có menu (Dán và đi tới…).",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.16/karen-app-1.0.16.zip",
-    "sha256": "3e1f9939e3e4eec21784a037eac2aca93dbae6d19507054c507c009a1219c90e",
-    "size": 278085
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.17/karen-app-1.0.17.zip",
+    "sha256": "d174159baf14660f315022bcbaf0756bd3e8e4cafa4c6deb228f970559d940a7",
+    "size": 285498
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.16/karen-full-1.0.16.zip",
-    "sha256": "10360d84109f67de7a07da8cd6dd739901411de433cb2d36ba5241a2a9916b06",
-    "size": 162111064
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.17/karen-full-1.0.17.zip",
+    "sha256": "1639992be83d55e6b9fa1b6266996c3e370399792d3c168859319ca3c2bb7d65",
+    "size": 162118478
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.16/Karen-Setup-1.0.16.exe",
-    "sha256": "65fc2ac09268072311d232335ca79d32d9b5f4c79e9bd7c5a7522beb6d246a5d",
-    "size": 115675619
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.17/Karen-Setup-1.0.17.exe",
+    "sha256": "1517bc3000f6a270172f5e014ddf418db08207936bb31c79b2a5ef77184b44fd",
+    "size": 115680702
   }
 }
