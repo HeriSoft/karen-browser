@@ -1,21 +1,21 @@
 {
-  "version": "1.0.18",
+  "version": "1.0.19",
   "electron": "45.5.0",
-  "date": "2026-11-30T16:46:28.700Z",
-  "notes": "Karen 1.0.18 — Karen Shield chặn popup và chuyển hướng: bấm chỗ trống bật quảng cáo, lớp phủ vô hình, link bị tráo đích, popunder, cửa sổ trắng biến thành quảng cáo, khung nhúng kéo cả tab đi. Bấm biểu tượng Shield để bật/tắt, cho phép từng trang và mở lại những gì bị chặn. Link thường, đăng nhập và thanh toán vẫn hoạt động.",
+  "date": "2026-12-05T05:04:55.214Z",
+  "notes": "Karen 1.0.19 — Bản cập nhật tới nhanh hơn: Karen kiểm tra mỗi 15 phút (trước là 6 giờ) và ngay sau khi máy thức dậy. Sửa lỗi Karen kẹt ở “Đang tải” khi mất mạng giữa chừng, khiến các bản sau không về.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.18/karen-app-1.0.18.zip",
-    "sha256": "b8ce5fd80a16f8bb816fb30199fe662da3311130b608484d6843be2777b8bce0",
-    "size": 292158
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.19/karen-app-1.0.19.zip",
+    "sha256": "2f8e7756043b0399f399ab8175ec0ba9a562269fdce5169b2b38017cccc280cf",
+    "size": 292591
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.18/karen-full-1.0.18.zip",
-    "sha256": "c9fc5ab5c298c2355f8cab50e09176a7becc9e3eb520cee283338a8802755fe0",
-    "size": 162125137
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.19/karen-full-1.0.19.zip",
+    "sha256": "f9dd40c42f9ee5583992d899c4a90834323b5c52753fe4007ebb9f70090dcac9",
+    "size": 162125570
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.18/Karen-Setup-1.0.18.exe",
-    "sha256": "232b32872f00e402b979f7abb020de48cfe92ab30f3b4677752a0a27831eb986",
-    "size": 115685833
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.19/Karen-Setup-1.0.19.exe",
+    "sha256": "77e29d4d3e1a336c57c92c582dd20d762629b5b983b852aa087c54c46d1761a9",
+    "size": 115685938
   }
 }
