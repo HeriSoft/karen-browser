@@ -1,21 +1,21 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.20",
   "electron": "45.5.0",
-  "date": "2026-12-05T05:04:55.214Z",
-  "notes": "Karen 1.0.19 — Bản cập nhật tới nhanh hơn: Karen kiểm tra mỗi 15 phút (trước là 6 giờ) và ngay sau khi máy thức dậy. Sửa lỗi Karen kẹt ở “Đang tải” khi mất mạng giữa chừng, khiến các bản sau không về.",
+  "date": "2026-12-06T07:27:58.493Z",
+  "notes": "Karen 1.0.20 — Không còn kéo cả máy treo: theo dõi RAM của máy, khi RAM sắp hết tự cho tab nền ngủ ngay; tab không phản hồi hiện thanh Dừng trang, tab bị dừng hiện Tải lại. Cài đặt → Ngủ sau: 5–60 phút (mặc định 10).",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.19/karen-app-1.0.19.zip",
-    "sha256": "2f8e7756043b0399f399ab8175ec0ba9a562269fdce5169b2b38017cccc280cf",
-    "size": 292591
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.20/karen-app-1.0.20.zip",
+    "sha256": "2a76c8f891152c48a7ac4a918bc85595f436dd260d687dfaa1c71b0701e35e15",
+    "size": 296972
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.19/karen-full-1.0.19.zip",
-    "sha256": "f9dd40c42f9ee5583992d899c4a90834323b5c52753fe4007ebb9f70090dcac9",
-    "size": 162125570
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.20/karen-full-1.0.20.zip",
+    "sha256": "12d6708664281b04704a6a97383c9b1fa5dbb27e297a5b835b6d67bece0787d7",
+    "size": 162129944
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.19/Karen-Setup-1.0.19.exe",
-    "sha256": "77e29d4d3e1a336c57c92c582dd20d762629b5b983b852aa087c54c46d1761a9",
-    "size": 115685938
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.20/Karen-Setup-1.0.20.exe",
+    "sha256": "47346d1f167a9c9616b93d91c33e2142f3476b96e34419fd569d9f7f4e99f55a",
+    "size": 115688718
   }
 }
