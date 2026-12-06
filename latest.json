@@ -1,21 +1,21 @@
 {
-  "version": "1.0.21",
+  "version": "1.0.22",
   "electron": "45.5.0",
-  "date": "2026-12-06T09:10:40.691Z",
-  "notes": "Chống treo máy vì hết RAM: tab dùng quá nhiều bộ nhớ (≈20% RAM, tối thiểu 1,5 GB) sẽ tự bị dừng kèm nút Tải lại; giới hạn bộ nhớ JavaScript mỗi trang 2 GB; kiểm tra RAM mỗi 3 giây và cho tab nền ngủ ngay khi RAM máy sắp hết.",
+  "date": "2026-12-06T09:52:41.633Z",
+  "notes": "Lưu ảnh/video: các mục 'Lưu … thành…' ở menu chuột phải và mọi tệp ảnh, video, âm thanh tải xuống giờ luôn mở hộp thoại chọn thư mục và tên tệp (mở sẵn thư mục lưu lần trước).",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.21/karen-app-1.0.21.zip",
-    "sha256": "6223ac0de4b7e0e59f49f07ab2b4e6be268da6d6b5a862739d0003c2a1747f90",
-    "size": 297558
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.22/karen-app-1.0.22.zip",
+    "sha256": "a09566fba4db0bfdf9b899a85c0cf1979cba91186b3650304445350feee4c5cc",
+    "size": 297666
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.21/karen-full-1.0.21.zip",
-    "sha256": "11aad2de00159ff64fd64a957764da2c26ee2ba5471f8917021e60062860c32e",
-    "size": 162130549
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.22/karen-full-1.0.22.zip",
+    "sha256": "3cadb7051df496f312064c4a3eb4c0bd2d2cdea4c5c2aeac6ee989993699d6b3",
+    "size": 162130656
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.21/Karen-Setup-1.0.21.exe",
-    "sha256": "77754af59f7b6b5b40e353d81dbd87f4d979bc5f2c8b26475a61fe695c778da1",
-    "size": 115689044
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.22/Karen-Setup-1.0.22.exe",
+    "sha256": "d3c36ec0d1eb174ce9724b3fdaf9cc70817d367bfa9771e8a2e1b7987511b668",
+    "size": 115689281
   }
 }
