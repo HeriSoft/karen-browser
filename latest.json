@@ -1,21 +1,21 @@
 {
-  "version": "1.0.24",
+  "version": "1.0.25",
   "electron": "45.5.0",
-  "date": "2026-12-08T16:10:35.269Z",
-  "notes": "Karen 1.0.24: gỡ bản Karen Speech tích hợp và nhãn Pro của 1.0.23; giữ nguyên tiện ích bạn tự cài.",
+  "date": "2026-12-08T16:47:43.141Z",
+  "notes": "Karen 1.0.25: Karen Speech tích hợp sẵn cho người dùng Pro, ID cố định nên giữ cấu hình khi cài lại, không còn bản trùng.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.24/karen-app-1.0.24.zip",
-    "sha256": "24fde84cd9309f548ce4ea1267376d70a4ec7e65925242498ec848ef620d2a7c",
-    "size": 297827
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.25/karen-app-1.0.25.zip",
+    "sha256": "2cdd33e1aabea2668c0df5d4a5430fc581b9f9e391352a173977668d8e42267e",
+    "size": 360405
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.24/karen-full-1.0.24.zip",
-    "sha256": "fdb30a7897059900b8c36640c3e108653afe37c982a8728d69ad5e7f6d10b9a2",
-    "size": 162130817
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.25/karen-full-1.0.25.zip",
+    "sha256": "bd6fd5971e2e0c3b49117ddaedbad6889ba18b229729758f487f972c1d2f483e",
+    "size": 162193395
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.24/Karen-Setup-1.0.24.exe",
-    "sha256": "e0ac497e0d06ab5334172c4bbf55ca3887079e6f31b470f4511290e41c24477c",
-    "size": 115689230
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.25/Karen-Setup-1.0.25.exe",
+    "sha256": "fdb589c9da9c0232fdb49b9580369d7e7ea211e25c8d32a2fca42b7e2f698bd8",
+    "size": 115739650
   }
 }
