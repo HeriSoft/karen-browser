@@ -1,21 +1,21 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "electron": "45.5.0",
-  "date": "2026-12-12T15:00:29.648Z",
-  "notes": "Tải tệp nhanh hơn trên các máy chủ khó tính: nhận diện đúng máy chủ hỗ trợ tải theo đoạn và tự bỏ kết nối chậm như IDM.",
+  "date": "2026-12-12T15:27:57.500Z",
+  "notes": "Loại tệp như IDM: tự tải đa luồng theo danh sách đuôi tệp (sửa được trong Cài đặt), chọn số kết nối, lưu theo nhóm Nén/Tài liệu/Nhạc/Video/Chương trình và lọc theo nhóm ở trang Tải xuống.",
   "app": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.28/karen-app-1.0.28.zip",
-    "sha256": "cbfb447eff48c3951a88fd5886c85f96677c4d4660cb92c6cb46d3495dbed1ca",
-    "size": 371532
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.29/karen-app-1.0.29.zip",
+    "sha256": "9fb21c7633332bec150a0dd3ac9b1f9db0640b489fae81a9688fe054352062cb",
+    "size": 377460
   },
   "full": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.28/karen-full-1.0.28.zip",
-    "sha256": "8c24460addc3393c7e8283b5524fd517862c5cca63dbab2fa5b5f134070cb71f",
-    "size": 162204522
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.29/karen-full-1.0.29.zip",
+    "sha256": "958a77c27b74c8a1dad17269eed2bf139b32d512b079aa1f31ea6dd57157d3ee",
+    "size": 162210436
   },
   "installer": {
-    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.28/Karen-Setup-1.0.28.exe",
-    "sha256": "73bd1c987cb5efc5b47b5e3361f1dc309964a307859792a908abcf03f4385c8f",
-    "size": 115748593
+    "url": "https://github.com/HeriSoft/karen-browser/releases/download/v1.0.29/Karen-Setup-1.0.29.exe",
+    "sha256": "4a9a238c53da94ebba185e4ad61823ec27e476c8d85933b26e3e4cc1ca002ed9",
+    "size": 115752327
   }
 }
